@@ -1,2 +1,13 @@
 input*.txt
 ShuaMusicBot
+# Python environments
+venv/
+.venv/
+pyvenv.cfg
+__pycache__/
+*.pyc
+Computations/
+# VS Code local configuration
+.vscode/
+# Log files
+*.log
